@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kelola Montir/Mekanik</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Kelola Montir/Mekanik</h2>
+    <form>
+      <label>Nama Mekanik</label>
+      <input type="text" name="nama"><br>
+
+      <label>Kategori</label>
+      <select name="kategori">
+        <option>Senior Mekanik</option>
+        <option>Junior Mekanik</option>
+        <option>Magang</option>
+      </select><br>
+
+      <label>Deskripsi Skill</label>
+      <textarea name="skill"></textarea><br>
+
+      <label>Kemampuan</label>
+      <div class="checkbox-group">
+        <label><input type="checkbox"> Service Ringan</label>
+        <label><input type="checkbox"> Service Besar</label>
+        <label><input type="checkbox"> Body Repair</label>
+      </div><br>
+
+      <label>Tempat Lahir, Tanggal Lahir</label>
+      <input type="text" name="tempat" placeholder="Tempat Lahir">
+      <input type="date" name="tanggal"><br>
+
+      <label>Telepon</label>
+      <input type="text" name="telepon"><br>
+
+      <div class="foto">
+        <img src="https://via.placeholder.com/100" alt="foto">
+        <div class="upload">Upload Foto</div>
+      </div>
+
+      <div class="buttons">
+        <input type="submit" value="Simpan">
+        <input type="reset" value="Reset">
+      </div>
+    </form>
+  </div>
+</body>
+</html>
